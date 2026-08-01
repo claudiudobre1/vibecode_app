@@ -1,0 +1,39 @@
+Prompt 3 - Monte Carlo bootstrap verification
+Timestamp: 2026-08-01 17:07:27 +03:00
+
+Input and defaults
+- Local fallback last yield: 3.4800000000%
+- Historical change unit: basis points
+- Scenarios: 500
+- Horizon: 30 days
+- Seed: 42
+- Sampling: bootstrap with replacement
+
+Direct simulation results at day 30
+- Run 1: P5=3.1900000000%, P50=3.4900000000%, P95=3.8005000000%
+- Run 2: P5=3.1900000000%, P50=3.4900000000%, P95=3.8005000000%
+- Same-seed paths equal: True
+- Same-seed percentiles equal: True
+- Percentile ordering valid on every day: True
+- Paths shape: (31, 501), including Day plus 500 scenario columns
+- Percentiles shape: (31, 4), including Day, P5, P50, P95
+
+Different-seed control
+- Seed 43: P5=3.1500000000%, P50=3.4850000000%, P95=3.8100000000%
+- Different-seed paths differ: True
+
+Streamlit integration
+- Run 1: P5=3.19%, P50=3.49%, P95=3.80%
+- Run 2: P5=3.19%, P50=3.49%, P95=3.80%
+- Displayed results equal: True
+- Exceptions in run 1: 0
+- Exceptions in run 2: 0
+- Maximum individual paths displayed: 30
+- Live server health: 200 ok
+
+Unchanged module SHA-256 hashes before and after tests
+- src/data_loader.py: 2B62B52D2D535FC450D508F2D6735DE4F1D2D8632E3D56B0B2E20E365C6E743E
+- src/indicators.py: 0E92332E02F3F36DA75CD30B285D1708655A435D8A3F70B5E998BD1C6FC87921
+- src/reporting.py: 2F6D5193DDA577DCE208730AF5BADA279185DB84BEF811E9E8AF40CFA6662593
+
+Conclusion: PASS

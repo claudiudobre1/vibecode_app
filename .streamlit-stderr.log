@@ -1,0 +1,345 @@
+2026-08-01 15:59:25.183 Did not auto detect external IP.
+Please go to https://docs.streamlit.io/ for debugging hints.
+Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py:519
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py:519>
+Traceback (most recent call last):
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\web\bootstrap.py", line 348, in run
+    if asyncio.get_running_loop().is_running():
+       ~~~~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: no running event loop
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\claud\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 519, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sender,
+        ^^^^^^^
+    ...<6 lines>...
+        pages,
+        ^^^^^^
+    )
+    ^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 616, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+        page_script_hash, fragment_ids_this_run, pages
+    )
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 750, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1154, in _populate_user_info_msg
+    inst = Installation.instance()
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 228, in instance
+    cls._instance = Installation()
+                    ~~~~~~~~~~~~^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 236, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ~~~~~~~~~~~~~~~~~~^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 209, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+         ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\claud\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 141, in __enter__
+    return next(self.gen)
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen os>", line 227, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\claud\\.streamlit'
+Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py:519
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py:519>
+Traceback (most recent call last):
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\web\bootstrap.py", line 348, in run
+    if asyncio.get_running_loop().is_running():
+       ~~~~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: no running event loop
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\claud\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 519, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sender,
+        ^^^^^^^
+    ...<6 lines>...
+        pages,
+        ^^^^^^
+    )
+    ^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 616, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+        page_script_hash, fragment_ids_this_run, pages
+    )
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 750, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1154, in _populate_user_info_msg
+    inst = Installation.instance()
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 228, in instance
+    cls._instance = Installation()
+                    ~~~~~~~~~~~~^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 236, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ~~~~~~~~~~~~~~~~~~^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 209, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+         ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\claud\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 141, in __enter__
+    return next(self.gen)
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen os>", line 227, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\claud\\.streamlit'
+Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py:519
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py:519>
+Traceback (most recent call last):
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\web\bootstrap.py", line 348, in run
+    if asyncio.get_running_loop().is_running():
+       ~~~~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: no running event loop
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\claud\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 519, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sender,
+        ^^^^^^^
+    ...<6 lines>...
+        pages,
+        ^^^^^^
+    )
+    ^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 616, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+        page_script_hash, fragment_ids_this_run, pages
+    )
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 750, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1154, in _populate_user_info_msg
+    inst = Installation.instance()
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 228, in instance
+    cls._instance = Installation()
+                    ~~~~~~~~~~~~^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 236, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ~~~~~~~~~~~~~~~~~~^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 209, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+         ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\claud\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 141, in __enter__
+    return next(self.gen)
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen os>", line 227, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\claud\\.streamlit'
+Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py:519
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py:519>
+Traceback (most recent call last):
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\web\bootstrap.py", line 348, in run
+    if asyncio.get_running_loop().is_running():
+       ~~~~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: no running event loop
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\claud\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 519, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sender,
+        ^^^^^^^
+    ...<6 lines>...
+        pages,
+        ^^^^^^
+    )
+    ^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 616, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+        page_script_hash, fragment_ids_this_run, pages
+    )
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 750, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1154, in _populate_user_info_msg
+    inst = Installation.instance()
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 228, in instance
+    cls._instance = Installation()
+                    ~~~~~~~~~~~~^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 236, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ~~~~~~~~~~~~~~~~~~^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 209, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+         ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\claud\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 141, in __enter__
+    return next(self.gen)
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen os>", line 227, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\claud\\.streamlit'
+Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py:519
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py:519>
+Traceback (most recent call last):
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\web\bootstrap.py", line 348, in run
+    if asyncio.get_running_loop().is_running():
+       ~~~~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: no running event loop
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\claud\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 519, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sender,
+        ^^^^^^^
+    ...<6 lines>...
+        pages,
+        ^^^^^^
+    )
+    ^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 616, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+        page_script_hash, fragment_ids_this_run, pages
+    )
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 750, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1154, in _populate_user_info_msg
+    inst = Installation.instance()
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 228, in instance
+    cls._instance = Installation()
+                    ~~~~~~~~~~~~^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 236, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ~~~~~~~~~~~~~~~~~~^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 209, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+         ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\claud\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 141, in __enter__
+    return next(self.gen)
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen os>", line 227, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\claud\\.streamlit'
+Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py:519
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py:519>
+Traceback (most recent call last):
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\web\bootstrap.py", line 348, in run
+    if asyncio.get_running_loop().is_running():
+       ~~~~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: no running event loop
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\claud\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 519, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sender,
+        ^^^^^^^
+    ...<6 lines>...
+        pages,
+        ^^^^^^
+    )
+    ^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 616, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+        page_script_hash, fragment_ids_this_run, pages
+    )
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 750, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1154, in _populate_user_info_msg
+    inst = Installation.instance()
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 228, in instance
+    cls._instance = Installation()
+                    ~~~~~~~~~~~~^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 236, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ~~~~~~~~~~~~~~~~~~^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 209, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+         ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\claud\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 141, in __enter__
+    return next(self.gen)
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen os>", line 227, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\claud\\.streamlit'
+Exception in callback AppSession._on_scriptrunner_event.<locals>.<lambda>() at F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py:519
+handle: <Handle AppSession._on_scriptrunner_event.<locals>.<lambda>() at F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py:519>
+Traceback (most recent call last):
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\web\bootstrap.py", line 348, in run
+    if asyncio.get_running_loop().is_running():
+       ~~~~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: no running event loop
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\claud\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 519, in <lambda>
+    lambda: self._handle_scriptrunner_event_on_event_loop(
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sender,
+        ^^^^^^^
+    ...<6 lines>...
+        pages,
+        ^^^^^^
+    )
+    ^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 616, in _handle_scriptrunner_event_on_event_loop
+    msg = self._create_new_session_message(
+        page_script_hash, fragment_ids_this_run, pages
+    )
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 750, in _create_new_session_message
+    _populate_user_info_msg(imsg.user_info)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\app_session.py", line 1154, in _populate_user_info_msg
+    inst = Installation.instance()
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 228, in instance
+    cls._instance = Installation()
+                    ~~~~~~~~~~~~^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 236, in __init__
+    self.installation_id_v4 = _get_machine_id_v4()
+                              ~~~~~~~~~~~~~~~~~~^^
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 209, in _get_machine_id_v4
+    with file_util.streamlit_write(filepath) as output:
+         ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\claud\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 141, in __enter__
+    return next(self.gen)
+  File "F:\Me stuff\Workshop vibecode\Workshop\starter_project\us10y_yield_lab\.venv\Lib\site-packages\streamlit\file_util.py", line 113, in streamlit_write
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen os>", line 227, in makedirs
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\claud\\.streamlit'

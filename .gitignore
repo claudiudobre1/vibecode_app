@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit-stdout.log
+.streamlit-stderr.log
+.DS_Store
+.vscode/
+prompt3_results.log
+prompt3_recheck_results.log
